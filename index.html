@@ -128,18 +128,18 @@ footer a:hover{color:#ff88a1}
 @media(max-width:660px){footer{padding-top:34px}.regions{grid-template-columns:1fr;gap:10px}footer h4{margin:4px 0}footer ul{display:flex;flex-wrap:wrap;column-gap:14px}footer li{margin:0;font-size:15px}footer .logo{font-size:23px}.footline{font-size:13px}.footgrid{padding-bottom:24px}}
 .orderSteps{list-style:none;counter-reset:step;padding:0;margin:24px 0 0;max-width:440px;display:grid;gap:22px}.orderSteps li{position:relative;padding-left:46px;color:#ccc9d6;counter-increment:step}.orderSteps b{display:block;color:white;font-size:18px;margin-bottom:3px}.orderSteps li:before{content:counter(step);position:absolute;left:0;top:0;background:#371423;color:#ff92b0;border:1px solid #893451;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:bold}label[for=when]{margin-top:10px}#when{margin-bottom:10px}@media(max-width:850px){.orderSteps{gap:14px;max-width:100%}.orderSteps li{padding-left:42px}.orderSteps b{font-size:16px}}
 .keyword{font-size:clamp(22px,2.15vw,34px);font-weight:800;letter-spacing:-.035em;margin-bottom:9px}.keyword strong{display:inline-block;background:#ed164c;border-radius:6px;padding:0 .28em;color:white;line-height:1.24}@media(max-width:700px){main .fine{font-size:12px}.keyword{font-size:clamp(20px,5.6vw,28px)}}@media(max-height:500px) and (min-width:550px){.keyword{font-size:19px}}
-#delivery{background:#2e2047;border:0;color:#fff}
+#delivery{background:#fff;color-scheme:light;border-top:1px solid #e3e0e8;color:#17131e}
 #delivery .panel{background:none;padding:0;border:0;border-radius:0}
-#delivery small,#delivery #gps{color:#ffc2d9}
-#delivery p,#delivery .orderSteps li,#delivery .fine{color:#e8e2f4}
-#delivery .orderSteps li:before{background:none;border:0;color:#ffacce;font-size:19px;width:24px;justify-content:start}
+#delivery small,#delivery #gps{color:#ae0e41}
+#delivery p,#delivery .orderSteps li,#delivery .fine{color:#45404f}
+#delivery .orderSteps li:before{background:none;border:0;color:#b40d42;font-size:19px;width:24px;justify-content:start}
 #delivery .orderSteps li{padding-left:32px}
-#delivery input,#delivery fieldset button{background:#2b1e42;border:1px solid #8e81a7;color:white;border-radius:7px}
-#delivery fieldset button[aria-pressed=true]{background:#fff;color:#302244;border-color:white}
-#delivery input::placeholder{color:#c8bfd9}
+#delivery input,#delivery fieldset button{background:white;border:1px solid #a7a1b2;color:#211b2c;border-radius:7px}
+#delivery fieldset button[aria-pressed=true]{background:#2e2047;color:white;border-color:#2e2047}
+#delivery input::placeholder{color:#66606e}
 #delivery #review,main #textPower{border-radius:8px;box-shadow:none}
 #delivery #review{background:#cf1044}
-#delivery :focus-visible{outline:3px solid #ffbad2;outline-offset:3px}
+#delivery :focus-visible{outline:3px solid #8e3ca5;outline-offset:3px}
 .mobilePhoto,.mobileTarget{display:none}
 @media screen and (max-width:700px){
 main{background:#fff;color:#111019;min-height:0;padding:0 6vw 30px;display:block;--photo:min(55vw,340px)}
@@ -163,8 +163,8 @@ section{padding:36px 6vw}
 #delivery .orderSteps{margin-top:18px;gap:12px}
 #delivery .orderSteps li{padding-left:26px}
 #delivery .orderSteps li:before{font-size:16px;height:24px}
-#delivery .panel{padding-top:24px;border-top:1px solid #635578}
-#delivery small{display:none}
+#delivery .panel{padding-top:24px;border-top:1px solid #dedbe3}
+#delivery small{display:flex;margin-bottom:10px}
 #delivery h2{margin:0 0 12px;font-size:36px}
 #delivery fieldset button{font-size:15px}
 #shop{background:white}
@@ -175,6 +175,7 @@ section{padding:36px 6vw}
 .products button{font-size:15px;text-align:left;justify-content:start}
 @media(max-width:360px){#delivery fieldset button{font-size:14px}main #textPower{font-size:16px}main #note{font-size:12px}header .btn{font-size:13px}}
 }
+#delivery .orderSteps b,#delivery legend,#delivery label{color:#17131e}#delivery #review{color:#fff}#delivery fieldset button:hover{border-color:#2e2047}
 </style>
 <svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
 <symbol id="bolt" viewBox="0 0 24 30"><path d="M12 0H24L14 11H23L3 30L10 16H1Z"/></symbol>
