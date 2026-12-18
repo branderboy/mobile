@@ -174,6 +174,28 @@ section{padding:36px 6vw}
 .products button{font-size:15px;text-align:left;justify-content:start}
 @media(max-width:360px){#delivery fieldset button{font-size:14px}main #textPower{font-size:16px}main #note{font-size:12px}header .btn{font-size:13px}}
 }
+
+/* polish: gradients + cleaner headline text */
+@media screen{
+#drain{z-index:-2}
+h1{letter-spacing:-.045em}
+#family details,#faq details,#reviews figure{background:transparent}
+main h1{text-shadow:0 2px 18px #0009}
+.primary,main #textPower,#delivery #review,#family .primary,.keyword strong{background:linear-gradient(135deg,#ff3a6b,#e0124a 55%,#b80b3c)}
+.primary:hover,main #textPower:hover,#delivery #review:hover{filter:brightness(1.08)}
+main:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#09080fd9 0%,#09080f99 30%,#09080f00 55%)}
+#delivery{background:linear-gradient(160deg,#3b2762 0%,#2e2047 45%,#1c1430 100%)}
+#shop{background:linear-gradient(180deg,#ffffff 0%,#f1eff7 100%)}
+.products article{background:linear-gradient(160deg,#ffffff,#f7f5fb);box-shadow:0 10px 30px #2e204714}
+#family,#faq,#reviews{background:linear-gradient(180deg,#ffffff 0%,#f7f6fa 100%)}
+footer{background:linear-gradient(180deg,#151120 0%,#09080f 60%)}
+}
+@media screen and (max-width:700px){
+main:before{display:none}
+main:after{background:linear-gradient(#09080f00 30%,#09080fcc 58%,#09080f 82%)}
+main h1{letter-spacing:-.04em}
+.products article{background:none;box-shadow:none}
+}
 </style>
 <svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
 <symbol id="bolt" viewBox="0 0 24 30"><path d="M12 0H24L14 11H23L3 30L10 16H1Z"/></symbol>
